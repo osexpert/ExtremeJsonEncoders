@@ -1,5 +1,5 @@
 # ExtremeJsonEncoders
-For System.Text.Json. A MinimalJsonEncoder, that only escape what the RFC require. Also a MaximalJsonEncoder, for fun:-)
+For System.Text.Json. A MinimalJsonEncoder, that only escape what RFC 8259 require. Also a MaximalJsonEncoder, for fun:-)
 
 ```
 Console.OutputEncoding = Encoding.UTF8;
